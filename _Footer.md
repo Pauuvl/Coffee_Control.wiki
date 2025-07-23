@@ -31,15 +31,42 @@ para que el equipo sepa a dónde entregar cada pedido.
 
 ### US-07.
 Como mesero,
-quiero recibir notificaciones cuando un pedido esté listo,
-para entregar más rápido y brindar mejor servicio.
+quiero poder ver mis pedidos pendientes.
+
+### US-08.
+Como mesero,
+quiero poder visualizar mis pedidos listos del día.
 
 ### US-08.
 Como mesero,
 quiero poder registrar el método de pago (efectivo, tarjeta, etc.),
-para que el sistema lleve control financiero y se facilite el cierre de caja.
+para que el cajero este atento al momento de finalizar pedido y se facilite el cierre de caja.
 
 ### US-09
 Como administrador,
 quiero que el sistema guarde un historial de pedidos por mesero,
 para monitorear el rendimiento y realizar auditorías si es necesario.
+
+### US-10.
+Como mesero,
+quiero que el sistema calcule el total del pedido automáticamente,
+para facilitar el proceso de cobro.
+
+###US-11
+Como mesero,
+quiero buscar productos fácilmente por nombre o categoría mediante una barra de búsqueda,
+para crear pedidos más rápido.
+
+###US-12
+Como mesero,
+quiero ingresar el nombre del cliente (opcional),
+para identificar el pedido si es para llevar.
+
+###US-13
+Como administrador, 
+quiero poder actualizar el menú.
+
+###US- 14
+Como mesero, 
+quiero poder registrar los clientes que sobrepasen cierta cantidad de dinero
+para recompensas.
