@@ -75,11 +75,11 @@ para recompensas.
 Como mesero, 
 quiero poder eliminar los pedidos cancelados.
 
-### US- 17
+### US- 16
 Como administrador, 
 quiero poder crear cuentas para los meseros.
 
-### US- 16
+### US- 17
 Como mesero,
 quiero poder registrarme con mi cargo.
 
