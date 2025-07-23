@@ -70,3 +70,17 @@ quiero poder actualizar el menú.
 Como mesero, 
 quiero poder registrar los clientes que sobrepasen cierta cantidad de dinero
 para recompensas.
+
+### US- 15
+Como mesero, 
+quiero poder eliminar los pedidos cancelados.
+
+### US- 17
+Como administrador, 
+quiero poder crear cuentas para los meseros.
+
+### US- 16
+Como mesero,
+quiero poder registrarme con mi cargo.
+
+
