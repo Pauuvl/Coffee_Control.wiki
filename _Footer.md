@@ -52,21 +52,21 @@ Como mesero,
 quiero que el sistema calcule el total del pedido automáticamente,
 para facilitar el proceso de cobro.
 
-###US-11
+### US-11
 Como mesero,
 quiero buscar productos fácilmente por nombre o categoría mediante una barra de búsqueda,
 para crear pedidos más rápido.
 
-###US-12
+### US-12
 Como mesero,
 quiero ingresar el nombre del cliente (opcional),
 para identificar el pedido si es para llevar.
 
-###US-13
+### US-13
 Como administrador, 
 quiero poder actualizar el menú.
 
-###US- 14
+### US- 14
 Como mesero, 
 quiero poder registrar los clientes que sobrepasen cierta cantidad de dinero
 para recompensas.
