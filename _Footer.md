@@ -83,4 +83,16 @@ quiero poder crear cuentas para los meseros.
 Como mesero,
 quiero poder registrarme con mi cargo.
 
+### US-18
+Como mesero,
+quiero cerrar sesión en mi cuenta.
 
+### US-19
+Como mesero,
+quiero ver el pedido completo antes de enviarlo,
+para verificar que todo esté correcto.
+
+### US-20
+Como mesero,
+quiero que el sistema me muestre un mensaje cuando un pedido se envíe correctamente,
+para saber que fue registrado sin errores.
