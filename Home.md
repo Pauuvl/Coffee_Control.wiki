@@ -64,64 +64,94 @@ As a waiter, I want to receive a visual notification when a new order is ready.
 ## US-21.
 As a waiter, I want to get a short message (popup) when the kitchen updates the status of my orders.
 
+# FR
 
 ### FR-01
-The system shall allow waiters to create and register orders.
+If a waiter places an order, then the system shall register it
 
 ### FR-02
-The system shall allow orders to be marked as take-out or dine-in.
+When creating an order, the system shall allow selection between dine-in and take-out
 
 ### FR-03
-The system shall let waiters add notes to each item in the order.
+If a product is selected, then the system shall allow the waiter to add a note to it
 
 ### FR-04
-The system shall display product availability in real-time.
+While placing an order, the system shall display all available products
 
 ### FR-05
-The system shall show the order status (pending, preparing, ready, delivered).
+If an order is registered, then the system shall show its status
 
 ### FR-06
-The system shall allow associating orders to specific table numbers.
+If dine-in is selected, then the system shall associate the order with a table number
 
 ### FR-07
-The system shall list all active orders for a waiter.
+After login, the system shall display all orders created by the logged-in waiter
 
 ### FR-08
-The system shall let waiters filter orders by status (pending, ready).
+During the viewing of orders, the system shall allow filtering by status
 
 ### FR-09
-The system shall allow payment method selection during order registration.
+While finalizing an order, the system shall allow the selection of a payment method
 
 ### FR-10
-The system shall store order history for each waiter.
+If a waiter registers an order, then the system shall store it in that waiter's order history
 
 ### FR-11
-The system shall calculate and show the total cost of each order.
+After selecting products, the system shall display the total cost of the order
 
 ### FR-12
-The system shall provide a search bar for locating products.
+During product selection, the system shall allow searching by product name
 
 ### FR-13
-The system shall allow optional customer names for take-out orders.
+If take-out is selected, then the system shall allow adding an optional customer name
 
 ### FR-14
-The system shall provide an interface to update menu items.
+After admin login, the system shall allow updating the product menu
 
 ### FR-15
-The system shall identify customers exceeding a threshold for rewards.
+If a customer exceeds a purchase threshold, then the system shall flag them
 
 ### FR-16
-The system shall allow canceling or deleting orders.
+If an order is not delivered, then the system shall allow its deletion
 
 ### FR-17
-The system shall allow an admin to create user accounts for waiters.
+After admin login, the system shall allow creating waiter accounts
 
 ### FR-18
-The system shall allow waiters to log in with their assigned role.
+Before accessing the system, the waiter shall login with valid credentials
 
 ### FR-19
-The system shall generate a summary of orders per waiter.
+After the work shift, the system shall generate a summary of orders per waiter
 
 ### FR-20
-The system shall display notifications when an order changes status.
+As soon as an order status changes, the system shall display a notification
+# NFR
+### NFR-01
+The system must support compatibility with the latest versions of modern web browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari, following W3C standards.
 
+### NFR-02
+The system must implement responsive design to automatically adapt its layout and functionality across various screen sizes and device types (e.g., smartphones, tablets, desktops).
+
+### NFR-03
+The system must enforce secure user authentication mechanisms using credentials (e.g., username and password) for waiter access.
+
+### NFR-04
+The entire user interface, including messages, buttons, and labels, must be displayed in Spanish, following localization standards.
+
+### NFR-05
+The system must achieve an average page load time of less than 3 seconds under normal operating conditions, as measured in standard browser performance audits.
+
+### NFR-06
+All user data, including active orders, must be stored in a cloud-based database in real-time to prevent loss due to accidental page closure or network disconnection.
+
+### NFR-07
+The system must be a web-based solution accessible through standard web browsers without requiring local installation or plug-ins.
+
+### NFR-08
+The interface must be designed with usability principles suitable for users with minimal digital literacy, incorporating intuitive navigation and clear visual hierarchy.
+
+### NFR-09
+The system must support concurrent access by multiple waiters without performance degradation, ensuring data consistency through session control and concurrency management.
+
+### NFR-10
+Order data must be isolated per user session so that only the assigned waiter can access, edit, or cancel their own orders, following role-based access control (RBAC) policies.
