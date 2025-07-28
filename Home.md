@@ -61,7 +61,7 @@ As a waiter, I want to see a summary of my orders at the end of my shift.
 ### US-20.
 As a waiter, I want to receive a visual notification when a new order is ready.
 
-## US-21.
+### US-21.
 As a waiter, I want to get a short message (popup) when the kitchen updates the status of my orders.
 
 # FR
