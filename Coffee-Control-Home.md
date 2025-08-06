@@ -19,9 +19,9 @@ The system will work on any computer running Windows or Linux that has access to
 d) Software interfaces:
 There will be two user roles: waiter and administrator.
 
--Waiter: Can create orders, check their order history, and register regular customers.
+• Waiter: Can create orders, check their order history, and register regular customers.
 
--Administrator: Has access to the complete order history, can update the menu, and register employees.
+• Administrator: Has access to the complete order history, can update the menu, and register employees.
 
 e) Communications interfaces:
 Communication between waiter and administrator is facilitated through features such as menu updates, order history, and staff management.
@@ -38,21 +38,21 @@ The application must run properly on modern browsers such as Google Chrome, Oper
 ## 1.2 Product functions
 The main functions of the system are:
 
--Allow waiters to create orders by selecting products with images and specifying quantities.
+• Allow waiters to create orders by selecting products with images and specifying quantities.
 
--Consult the order history filtered by day or week, with real-time status updates.
+• Consult the order history filtered by day or week, with real-time status updates.
 
--Let the administrator update the menu from the control panel.
+• Let the administrator update the menu from the control panel.
 
--Identify if the order is for takeaway or dine-in, requesting the name or table number.
+• Identify if the order is for takeaway or dine-in, requesting the name or table number.
 
--Automatically calculate the total order value and generate an invoice before confirmation.
+• Automatically calculate the total order value and generate an invoice before confirmation.
 
--Add comments, register the payment method, and search for products by name.
+• Add comments, register the payment method, and search for products by name.
 
--Clearly separate the roles of administrator and waiter.
+• Clearly separate the roles of administrator and waiter.
 
--Allow editing or deletion of items before confirming the order and show a preview for review.
+• Allow editing or deletion of items before confirming the order and show a preview for review.
 
 ## 1.3 User Characteristics
 The product is aimed at coffee shop waiters and administrators, who typically have basic education (high school). Ease of use is prioritized, as workers must handle multiple tasks in a short amount of time, especially during peak hours. The application does not require advanced technical knowledge and guides the user step-by-step through the order-taking process.
@@ -83,11 +83,11 @@ The system will use the HTTPS protocol to ensure secure and encrypted communicat
 h) Quality requirements:
 System reliability (at least 99% availability).
 
--Response time under 3 seconds.
+• Response time under 3 seconds.
 
--Data security and privacy (with roles and restrictions).
+• Data security and privacy (with roles and restrictions).
 
--Compliance with data protection regulations.
+• Compliance with data protection regulations.
 
 
 i) Criticality of the application:
@@ -120,11 +120,16 @@ Currently, many waiters still take customer orders manually or use some existing
 
 
 ### The technologies that we will use in our project are:
-•	Django
-•	React
-•	Boostrap
-•	HTML
-•	CSS
+• Django: 
+https://www.djangoproject.com/
+• React: 
+https://es.react.dev/
+• Boostrap: 
+https://getbootstrap.com/docs/5.3/utilities/link/
+• HTML: 
+https://lenguajehtml.com/
+• CSS: 
+https://lenguajecss.com/
 
 ### d) Special packaging instructions:
 No special packaging is required to use Coffee Control. The application is web-based and accessible directly from a browser. No local installation or export process is needed.
