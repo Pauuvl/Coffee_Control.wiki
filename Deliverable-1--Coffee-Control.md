@@ -1,5 +1,8 @@
 # **Coffee Control**
+
 <img width="1024" height="1024" alt="imagen_2025-08-06_102340977" src="https://github.com/user-attachments/assets/08bf6db8-5d2c-470e-8362-9205cfb80cef" />
+
+# Vision Board
 
 ![Imagen de WhatsApp 2025-07-26 a las 14 27 50_912e122d](https://github.com/user-attachments/assets/a51ddaf8-cabe-4ec6-a7a6-95a76057f866)
 
@@ -501,7 +504,7 @@ The class assignments have been developed collaboratively and are being progress
 
 •  The system architecture, which is based on a layered structure to facilitate maintainability and scalability.
 
-• The script for the *pitch*, which will serve as a review for Delivery #1.
+• The script for the pitch, which will serve as a review for Delivery #1.
 
 
 
