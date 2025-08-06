@@ -122,19 +122,24 @@ Currently, many waiters still take customer orders manually or use some existing
 ### The technologies that we will use in our project are:
 • Django: 
 https://www.djangoproject.com/
+
 • React: 
 https://es.react.dev/
+
 • Boostrap: 
 https://getbootstrap.com/docs/5.3/utilities/link/
+
 • HTML: 
 https://lenguajehtml.com/
+
 • CSS: 
 https://lenguajecss.com/
 
 ### d) Special packaging instructions:
 No special packaging is required to use Coffee Control. The application is web-based and accessible directly from a browser. No local installation or export process is needed.
 
-# US
+# User history
+
 ### US-01.
 As a waiter, I want to register orders digitally (for take-out or dine-in), so the kitchen receives the information clearly and quickly.
 
@@ -198,7 +203,9 @@ As a waiter, I want to receive a visual notification when a new order is ready.
 ### US-21.
 As a waiter, I want to get a short message (popup) when the kitchen updates the status of my orders.
 
-# 3.1 FR
+# 3. Specific requirements
+
+## 3.1 Functions
 
 ### FR-01
 If a waiter places an order, then the system shall register it
@@ -259,7 +266,9 @@ After the work shift, the system shall generate a summary of orders per waiter
 
 ### FR-20
 As soon as an order status changes, the system shall display a notification
-#  NFR
+
+## NFR
+
 ### NFR-01
 The system must support compatibility with the latest versions of modern web browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari, following W3C standards.
 
