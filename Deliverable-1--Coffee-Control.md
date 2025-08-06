@@ -506,8 +506,26 @@ The class assignments have been developed collaboratively and are being progress
 • The script for the pitch, which will serve as a review for Delivery #1.
 
 
-
 # 6. Pitch
+
+Imagine a coffee shop during rush hour.
+Waiters running around, orders mixed up, chaos in the kitchen—a total disaster.
+
+Now picture the opposite: speed, order, and full control from any device.
+
+That’s why we created Coffee Control—a simple yet powerful web application that allows waiters to instantly register orders, whether for dine-in or takeout.
+
+No installations. No complications. Just open a browser, log in, and get to work.
+
+Plus, an admin profile makes it easy to manage users and view the order history in real time.
+
+Our focus: speed, clarity, and efficiency in service.
+
+We’re ready to digitize coffee shops with a lightweight, accessible system—100% in Spanish.
+
+Why invest in Coffee Control?
+Because it transforms chaos into organization, disorder into efficiency, and frustration into satisfaction.
+It boosts staff productivity, reduces human error, and improves the experience for the end customer.
 
 
 
