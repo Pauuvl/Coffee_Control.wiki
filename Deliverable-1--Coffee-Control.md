@@ -455,7 +455,54 @@ The development and operation of the *Coffee Control* system are subject to the 
 
 # 5. Project management
 
-# Pitch
+## Weekly Meetings
+
+### Week 1:
+
+During the first week, we conducted a brainstorming session that allowed us to define the product we will develop: an application focused on improving processes in coffee shops. We established the overall approach of the project and agreed on key points such as the frequency of weekly meetings (*weeklies*) and communication channels. This stage also helped us get to know each other better as a team, identify individual strengths, and thus enable a more efficient task distribution.
+
+At the end of the meeting, we divided the *vision board* tasks so that each team member could work on their part during the week, and it was agreed that progress would be presented in the next session.
+
+### Week 2:
+As planned, we met on Saturday to share individual progress on the assigned topics. During the session, we exchanged feedback and provided support to those who faced difficulties.
+We also focused on the components of **Delivery #1**, dividing the sections among the team members. In addition, we organized the structure of the GitHub repository under the name **Coffee\_Control**, which allowed us to centralize the team’s work and manage tasks collaboratively. It was agreed that the following week would be dedicated to developing each section of the delivery.
+
+### Week 3:
+We met again on Saturday, as in previous weeks. The discussion focused on the progress of **Delivery #1**. At that point, we were waiting for feedback from the professor to publish the content on the wiki. We also organized the distribution of speaking parts for the explanatory video (*pitch*), agreed to add the technologies to section #2, and discussed possible dates for recording the video for section #4.
+
+Although we wanted to define the initial coding tasks, we decided to postpone that decision until we received the professor's approval. Therefore, the distribution of development tasks was scheduled for Week 4.
+
+## Report Retrospective
+
+### Continue doing (good practices we will keep):
+
+• Holding weekly meetings on Saturdays, the day when everyone is available.
+• Using the WhatsApp group as an active channel to quickly resolve questions and share suggestions.
+• Keeping the code clean from the beginning, documenting it properly with comments.
+
+### Start doing (process improvements):**
+
+• Deepening our knowledge of Django on our own, since the initial workshop was helpful but not enough for full development.
+• Using a shared document to increase visibility of each member's work in real time.
+• Planning ahead for the assignment of coding tasks, once we receive feedback from the professor.
+
+### Stop doing (practices we will leave behind):
+
+• Avoiding isolated work without coordination. We will use the shared document and the repository to foster more transparent and effective collaboration.
+
+
+## Class Assignments
+
+The class assignments have been developed collaboratively and are being progressively integrated into the **Coffee\_Control** repository wiki, as we receive the professor's instructions. Among the elements we are currently including are:
+
+• The project's *vision board*.
+•  The user stories prior to the formulation of the main requirements or functions.
+•  The system architecture, which is based on a layered structure to facilitate maintainability and scalability.
+• The script for the *pitch*, which will serve as a review for Delivery #1.
+
+
+
+# 6. Pitch
 
 
 
