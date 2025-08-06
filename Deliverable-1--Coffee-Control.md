@@ -187,10 +187,10 @@ As a waiter, I want to see the order status (pending, preparing, ready, delivere
 As a waiter, I want to assign an order to a specific table or order number to ensure proper delivery.
 
 • US-07.
-As a waiter, I want to view my pending orders.
+As a server, I want to see my pending orders so I know which ones I need to get soon.
 
 • US-08.
-As a waiter, I want to see the ready orders of the day.
+As a server, I want to see the orders ready for the day to know how I performed.
 
 • US-09.
 As a waiter, I want to register the payment method (cash, card, etc.) to help the cashier at checkout.
@@ -208,26 +208,25 @@ As a waiter, I want to search for products by name or category using a search ba
 As a waiter, I want to enter the customer’s name (optional) to identify the take-out orders.
 
 • US-14.
-As an admin, I want to update the menu.
+As an admin, I want to update the menu to avoid offering products that are no longer available.
 
 • US-15.
 As a waiter, I want to mark customers who exceed a certain purchase amount to assign them rewards.
 
 • US-16.
-As a waiter, I want to delete canceled orders.
+As a waiter, I want to delete canceled orders to don't full the principal page of orders with that.
 
 • US-17.
-As an admin, I want to create accounts for waiters.
+As an admin, I want to create accounts to the waiters to have a control of the workers.
 
 • US-18.
-As a waiter, I want to register myself with my role in the system.
+As a waiter, I want to register myself with my role in the system to use the app without problems. 
 
 • US-19.
-As a waiter, I want to see a summary of my orders at the end of my shift.
+As a waiter, I want to see a summary of my orders at the end of my shift to see my performance. 
 
 • US-20.
-As a waiter, I want to receive a visual notification when a new order is ready.
-
+As a waiter, I want to receive a visual notification when a new order is ready to go and take it to the table or customer. 
 
 # 3. Specific requirements
 
