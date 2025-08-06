@@ -329,5 +329,46 @@ Relationship: A Waiter can have multiple Sessions (one-to-many relationship). Th
 e) Each session must be strictly associated with a valid user. It will not be possible to store session records without linking them to an existing user.
 
 f) Session data must be retained for at least 3 months, which is sufficient time for any internal analysis needed by the administration.
- 
+ ## 3.4 
+
+The development and operation of the *Coffee Control* system are subject to the following constraints:
+
+### 1. Technology and Platform
+
+    • The system must be developed using Django and must use a relational database (PostgreSQL or SQLite).
+
+### 2. Data Security and Privacy
+
+   • The system must comply with Colombia’s *Ley 1581 de 2012* for the protection of personal data.
+   • All sensitive user and order data must be stored securely.
+
+### 3. User Roles and Access
+
+   • Only authorized restaurant personnel (e.g., administrators and waiters) may access system functionalities.
+   • Customers do not interact directly with the system.
+
+### 4. System Availability
+
+   •The system must be available for use during the restaurant’s business hours.
+
+### 5. Performance Constraints
+
+   • The system must handle multiple concurrent users (restaurant staff) without significant delays in core operations (creating orders, viewing products).
+
+### 6. Regulatory Compliance
+
+   • The system must retain digital records of orders for at least **one month**, as required by internal restaurant policies for audits and control.
+
+### 7. Design and UI Constraints
+
+   • The interface must be simple, responsive, and functional for use on tablets or computers typically used by restaurant staff.
+   • Branding elements (logo, colors, typography) must follow the style guide agreed upon with the client.
+
+### 8. Project Limitations
+
+   • The initial version does not include payment integrations or external delivery service connections.
+   • Advanced features like order prediction or customer-facing modules are out of scope for the current phase.
+
+
+
 
