@@ -340,11 +340,13 @@ The development and operation of the *Coffee Control* system are subject to the 
 ### 2. Data Security and Privacy
 
    • The system must comply with Colombia’s *Ley 1581 de 2012* for the protection of personal data.
+
    • All sensitive user and order data must be stored securely.
 
 ### 3. User Roles and Access
 
    • Only authorized restaurant personnel (e.g., administrators and waiters) may access system functionalities.
+
    • Customers do not interact directly with the system.
 
 ### 4. System Availability
@@ -362,11 +364,14 @@ The development and operation of the *Coffee Control* system are subject to the 
 ### 7. Design and UI Constraints
 
    • The interface must be simple, responsive, and functional for use on tablets or computers typically used by restaurant staff.
+
    • Branding elements (logo, colors, typography) must follow the style guide agreed upon with the client.
 
 ### 8. Project Limitations
 
    • The initial version does not include payment integrations or external delivery service connections.
+
+
    • Advanced features like order prediction or customer-facing modules are out of scope for the current phase.
 
 
