@@ -335,7 +335,7 @@ The development and operation of the *Coffee Control* system are subject to the 
 
 ### 1. Technology and Platform
 
-    • The system must be developed using Django and must use a relational database (PostgreSQL or SQLite).
+   • The system must be developed using Django and must use a relational database 
 
 ### 2. Data Security and Privacy
 
