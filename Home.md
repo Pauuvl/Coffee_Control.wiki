@@ -201,11 +201,15 @@ Order data must be isolated per user session so that only the assigned waiter ca
 ## 3.3 Requirement 4: User Session Logging
 
 The database must store a record of each session initiated by users (waiters and administrators). Stored data must include: user ID, login date and time, and logout date and time (whether manually or due to browser closure).
+
 b) This information will be used occasionally, mainly by administrators who need to verify usage patterns, monitor attendance, or conduct internal audits.
+
  c) Only administrators will have access to this information. Waiters will not be able to view session logs, whether their own or those of others.
 d) Entities involved: Waiter, Session.
 Relationship: A Waiter can have multiple Sessions (one-to-many relationship). The Session entity must include fields for login and logout timestamps.
+
 e) Each session must be strictly associated with a valid user. It will not be possible to store session records without linking them to an existing user.
- f) Session data must be retained for at least 3 months, which is sufficient time for any internal analysis needed by the administration.
+
+f) Session data must be retained for at least 3 months, which is sufficient time for any internal analysis needed by the administration.
  
 
