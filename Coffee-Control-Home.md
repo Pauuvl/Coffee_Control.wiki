@@ -1,6 +1,104 @@
 # **Coffee Control**
 ![Imagen de WhatsApp 2025-07-26 a las 14 27 50_912e122d](https://github.com/user-attachments/assets/a51ddaf8-cabe-4ec6-a7a6-95a76057f866)
-## 2. References
+
+# 1. Introduction
+ Coffee Control is a web application designed to improve order management in coffee shops, aimed at administrators and waitstaff. Its main goal is to optimize the handling of orders, their history, and staff performance control. Currently, many workers rely on memory or improvised notes; this solution aims to professionalize the process by facilitating traceability, customer service, and operational analysis.
+
+## 1.1 Product Perspective
+a) System interfaces:
+The interface will be intuitive, simple, and minimalist. A clear user experience is prioritized, avoiding visual overload, which differentiates Coffee Control from robust but hard-to-use solutions like FrontRest.
+
+b) User interfaces:
+There will be two main access points: Sign Up and Log In. The administrator can create accounts for the waiters; however, they can also register independently if their accounts have not been previously created.
+
+c) Hardware Interfaces:
+The system will work on any computer running Windows or Linux that has access to web browsers like Google Chrome. No installation is required.
+
+d) Software interfaces:
+There will be two user roles: waiter and administrator.
+
+-Waiter: Can create orders, check their order history, and register regular customers.
+
+-Administrator: Has access to the complete order history, can update the menu, and register employees.
+
+e) Communications interfaces:
+Communication between waiter and administrator is facilitated through features such as menu updates, order history, and staff management.
+
+f) Memory:
+The system will store each order with the following information: products, payment method, comments, total amount, service type (takeaway or dine-in), name or table number, date, responsible waiter, and possible rewards. It will also store the real-time updated inventory.
+
+g) Operations:
+The system will automatically calculate the total of the order, show a confirmation before sending it, allow for review and error correction, and update the order status (pending, ready, delivered, canceled).
+
+h) Site adaptation requirements.:
+The application must run properly on modern browsers such as Google Chrome, Opera, and Firefox, as well as on devices like tablets and smartphones.
+
+## 1.2 Product functions
+The main functions of the system are:
+
+-Allow waiters to create orders by selecting products with images and specifying quantities.
+
+-Consult the order history filtered by day or week, with real-time status updates.
+
+-Let the administrator update the menu from the control panel.
+
+-Identify if the order is for takeaway or dine-in, requesting the name or table number.
+
+-Automatically calculate the total order value and generate an invoice before confirmation.
+
+-Add comments, register the payment method, and search for products by name.
+
+-Clearly separate the roles of administrator and waiter.
+
+-Allow editing or deletion of items before confirming the order and show a preview for review.
+
+## 1.3 User Characteristics
+The product is aimed at coffee shop waiters and administrators, who typically have basic education (high school). Ease of use is prioritized, as workers must handle multiple tasks in a short amount of time, especially during peak hours. The application does not require advanced technical knowledge and guides the user step-by-step through the order-taking process.
+
+## 1.4 Limitations
+
+a) Regulatory policies:
+The Habeas Data laws for handling personal data will be respected, ensuring that stored information is used exclusively for internal operational purposes.
+
+b) Hardware limitations:
+At least one functional computer with internet access and a web browser is required.
+
+c) Interfaces to other applications:
+In the future, integration with the billing or cash register system could be implemented, depending on the coffee shop's existing infrastructure.
+
+d) Parallel Operation:
+The application will update the product inventory in real time to prevent duplication between waiters.
+
+e) Auditing functions:
+A detailed history will be kept to validate claims, monitor performance, and ensure traceability.
+
+f) Control functions:
+The system will require authentication for access, and only authorized users will be able to view or modify information.
+
+g) Signal handshake protocols:
+The system will use the HTTPS protocol to ensure secure and encrypted communication between users and the server. Additionally, WebSockets will be considered for efficient, real-time data transmission, such as updating order statuses or inventory changes across multiple users. This combination guarantees stable connectivity, fast response times, and ease of integration.
+
+h) Quality requirements:
+System reliability (at least 99% availability).
+
+-Response time under 3 seconds.
+
+-Data security and privacy (with roles and restrictions).
+
+-Compliance with data protection regulations.
+
+
+i) Criticality of the application:
+The system is essential for the coffee shop's operation, ensuring order organization and staff management.
+
+j) Safety and security considerations:
+Use of authentication for access and a secure database to protect sensitive information.
+
+k) Physical/mental considerations:
+It is designed for people with basic reading and writing skills and can be used with a brief orientation.
+
+# 2. References
+
 ### a) Input format:
 The waiter can log into the system using their employee account, which was previously created by the administrator. Then, the waiter selects the products that the customer wants, interacting with the menu more easily since they only need to click on the image of the product they wish to add.
 Output format:
@@ -9,10 +107,13 @@ Once the order is confirmed, the system automatically saves all the order detail
 ### b) Supporting or background information:
 Currently, many waiters still take customer orders manually or use some existing applications that complicate the process. While these systems may allow product selection digitally, they often lack proper order history storage and, most importantly, require the waiter to manually calculate the total cost of the order.
 “Coffee Control” offers a visual, fast, and simple solution, where waiters only need to click on product images to build the order, while the system automatically calculates the total and stores all the relevant information.
+
 ### c) Problems the software aims to solve:
-•	The disorganization that some coffee shops experience when taking orders, especially on days with a high number of customers, making it difficult for waiters to manage handwritten orders and pass them to the kitchen.
-•	The difficulty of calculating large orders, which, while solvable with a calculator, can slow down the process. The software eliminates the need for any manual calculations.
-•	The complexity of other existing applications, which often present a lifeless and hard-to-understand interface.
+• The disorganization that some coffee shops experience when taking orders, especially on days with a high number of customers, making it difficult for waiters to manage handwritten orders and pass them to the kitchen.
+
+• The difficulty of calculating large orders, which, while solvable with a calculator, can slow down the process. The software eliminates the need for any manual calculations.
+
+• The complexity of other existing applications, which often present a lifeless and hard-to-understand interface.
 “Coffee Control” solves these problems by offering a clean, visual interface, an individual login system for each waiter, and automatic order history tracking.
 
 
