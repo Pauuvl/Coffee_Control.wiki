@@ -182,7 +182,7 @@ The system must support concurrent access by multiple waiters without performanc
 ### NFR-10
 Order data must be isolated per user session so that only the assigned waiter can access, edit, or cancel their own orders, following role-based access control (RBAC) policies.
 
-# 3.2 Usability requirements
+## 3.2 Usability requirements
 
 1. WHILE the user navigates through the platform, THEN THE Coffee Control system SHALL PROVIDE a simple and consistent interface structure, maintaining the same layout and visual logic across all views, to ensure intuitive use for non-technical users.
 
