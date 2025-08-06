@@ -8,15 +8,19 @@
 
 ## 1.1 Product Perspective
 a) System interfaces:
+
 The interface will be intuitive, simple, and minimalist. A clear user experience is prioritized, avoiding visual overload, which differentiates Coffee Control from robust but hard-to-use solutions like FrontRest.
 
 b) User interfaces:
+
 There will be two main access points: Sign Up and Log In. The administrator can create accounts for the waiters; however, they can also register independently if their accounts have not been previously created.
 
 c) Hardware Interfaces:
+
 The system will work on any computer running Windows or Linux that has access to web browsers like Google Chrome. No installation is required.
 
 d) Software interfaces:
+
 There will be two user roles: waiter and administrator.
 
 • Waiter: Can create orders, check their order history, and register regular customers.
@@ -24,18 +28,23 @@ There will be two user roles: waiter and administrator.
 • Administrator: Has access to the complete order history, can update the menu, and register employees.
 
 e) Communications interfaces:
+
 Communication between waiter and administrator is facilitated through features such as menu updates, order history, and staff management.
 
 f) Memory:
+
 The system will store each order with the following information: products, payment method, comments, total amount, service type (takeaway or dine-in), name or table number, date, responsible waiter, and possible rewards. It will also store the real-time updated inventory.
 
 g) Operations:
+
 The system will automatically calculate the total of the order, show a confirmation before sending it, allow for review and error correction, and update the order status (pending, ready, delivered, canceled).
 
-h) Site adaptation requirements.:
+h) Site adaptation requirements:
+
 The application must run properly on modern browsers such as Google Chrome, Opera, and Firefox, as well as on devices like tablets and smartphones.
 
 ## 1.2 Product functions
+
 The main functions of the system are:
 
 • Allow waiters to create orders by selecting products with images and specifying quantities.
@@ -60,28 +69,36 @@ The product is aimed at coffee shop waiters and administrators, who typically ha
 ## 1.4 Limitations
 
 a) Regulatory policies:
+
 The Habeas Data laws for handling personal data will be respected, ensuring that stored information is used exclusively for internal operational purposes.
 
 b) Hardware limitations:
+
 At least one functional computer with internet access and a web browser is required.
 
 c) Interfaces to other applications:
+
 In the future, integration with the billing or cash register system could be implemented, depending on the coffee shop's existing infrastructure.
 
 d) Parallel Operation:
+
 The application will update the product inventory in real time to prevent duplication between waiters.
 
 e) Auditing functions:
+
 A detailed history will be kept to validate claims, monitor performance, and ensure traceability.
 
 f) Control functions:
+
 The system will require authentication for access, and only authorized users will be able to view or modify information.
 
 g) Signal handshake protocols:
+
 The system will use the HTTPS protocol to ensure secure and encrypted communication between users and the server. Additionally, WebSockets will be considered for efficient, real-time data transmission, such as updating order statuses or inventory changes across multiple users. This combination guarantees stable connectivity, fast response times, and ease of integration.
 
 h) Quality requirements:
-System reliability (at least 99% availability).
+
+• System reliability (at least 99% availability).
 
 • Response time under 3 seconds.
 
@@ -91,19 +108,25 @@ System reliability (at least 99% availability).
 
 
 i) Criticality of the application:
+
 The system is essential for the coffee shop's operation, ensuring order organization and staff management.
 
 j) Safety and security considerations:
+
 Use of authentication for access and a secure database to protect sensitive information.
 
 k) Physical/mental considerations:
+
 It is designed for people with basic reading and writing skills and can be used with a brief orientation.
 
 # 2. References
 
 ### a) Input format:
+
 The waiter can log into the system using their employee account, which was previously created by the administrator. Then, the waiter selects the products that the customer wants, interacting with the menu more easily since they only need to click on the image of the product they wish to add.
+
 Output format:
+
 Once the order is confirmed, the system automatically saves all the order details. Moreover, not only is the order stored, but the system also calculates the total price, so the waiter doesn’t have to do the math manually.
 
 ### b) Supporting or background information:
@@ -111,6 +134,7 @@ Currently, many waiters still take customer orders manually or use some existing
 “Coffee Control” offers a visual, fast, and simple solution, where waiters only need to click on product images to build the order, while the system automatically calculates the total and stores all the relevant information.
 
 ### c) Problems the software aims to solve:
+
 • The disorganization that some coffee shops experience when taking orders, especially on days with a high number of customers, making it difficult for waiters to manage handwritten orders and pass them to the kitchen.
 
 • The difficulty of calculating large orders, which, while solvable with a calculator, can slow down the process. The software eliminates the need for any manual calculations.
@@ -224,81 +248,81 @@ While placing an order, the system shall display all available products
 • FR-05
 If an order is registered, then the system shall show its status
 
-### FR-06
+• FR-06
 If dine-in is selected, then the system shall associate the order with a table number
 
-### FR-07
+• FR-07
 After login, the system shall display all orders created by the logged-in waiter
 
-### FR-08
+• FR-08
 During the viewing of orders, the system shall allow filtering by status
 
-### FR-09
+• FR-09
 While finalizing an order, the system shall allow the selection of a payment method
 
-### FR-10
+• FR-10
 If a waiter registers an order, then the system shall store it in that waiter's order history
 
-### FR-11
+•  FR-11
 After selecting products, the system shall display the total cost of the order
 
-### FR-12
+•  FR-12
 During product selection, the system shall allow searching by product name
 
-### FR-13
+•  FR-13
 If take-out is selected, then the system shall allow adding an optional customer name
 
-### FR-14
+•  FR-14
 After admin login, the system shall allow updating the product menu
 
-### FR-15
+• FR-15
 If a customer exceeds a purchase threshold, then the system shall flag them
 
-### FR-16
+• FR-16
 If an order is not delivered, then the system shall allow its deletion
 
-### FR-17
+• FR-17
 After admin login, the system shall allow creating waiter accounts
 
-### FR-18
+• FR-18
 Before accessing the system, the waiter shall login with valid credentials
 
-### FR-19
+• FR-19
 After the work shift, the system shall generate a summary of orders per waiter
 
-### FR-20
+• FR-20
 As soon as an order status changes, the system shall display a notification
 
-## NFR
+### Non functional requirements
 
-### NFR-01
+• NFR-01
 The system must support compatibility with the latest versions of modern web browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari, following W3C standards.
 
-### NFR-02
+• NFR-02
 The system must implement responsive design to automatically adapt its layout and functionality across various screen sizes and device types (e.g., smartphones, tablets, desktops).
 
-### NFR-03
+• NFR-03
 The system must enforce secure user authentication mechanisms using credentials (e.g., username and password) for waiter access.
 
-### NFR-04
+• NFR-04
 The entire user interface, including messages, buttons, and labels, must be displayed in Spanish, following localization standards.
 
-### NFR-05
+• NFR-05
 The system must achieve an average page load time of less than 3 seconds under normal operating conditions, as measured in standard browser performance audits.
 
-### NFR-06
+• NFR-06
 All user data, including active orders, must be stored in a cloud-based database in real-time to prevent loss due to accidental page closure or network disconnection.
 
-### NFR-07
+• NFR-07
 The system must be a web-based solution accessible through standard web browsers without requiring local installation or plug-ins.
 
-### NFR-08
+• NFR-08
 The interface must be designed with usability principles suitable for users with minimal digital literacy, incorporating intuitive navigation and clear visual hierarchy.
 
-### NFR-09
+• NFR-09
 The system must support concurrent access by multiple waiters without performance degradation, ensuring data consistency through session control and concurrency management.
 
-### NFR-10
+• NFR-10
 Order data must be isolated per user session so that only the assigned waiter can access, edit, or cancel their own orders, following role-based access control (RBAC) policies.
 
 ## 3.2 Usability requirements
