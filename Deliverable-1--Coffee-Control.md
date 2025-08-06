@@ -347,41 +347,61 @@ Order data must be isolated per user session so that only the assigned waiter ca
 ### Requirement 1: Order Information
 
 a) The database must store detailed information about customer orders, including: the waiter who attended the table, the products ordered by the customer, the quantity of each product, and the total price of the order.
+
 b) This information will be queried frequently, for example, when reviewing the order history of a specific day or week (high frequency of use).
+
 c) Waiters will only be able to access the orders they have placed. Administrators, on the other hand, will have full access to all system orders to monitor the individual performance of each waiter.
+
 d) Entities involved: Order, Waiter, and Product.
 Relationships: An Order is placed by a single Waiter (one-to-many relationship), and an Order can contain one or more Products (many-to-many relationship).
+
 e) It will not be possible to register an order without associated products, and each product must have a valid quantity (greater than zero).
+
 f) Orders will be retained for a minimum period of 3 months before being archived. This period allows administrators to review performance history and evaluate waiters.
 
 ### Requirement 2: User Information (Waiters)
 
 a) The database must store the basic information of each waiter, including: full name, email address assigned by the administrator, password (also assigned and securely encrypted), and the role they fulfill within the system.
+
 b) This information will be used constantly, as it is required for the login and authentication process in the application.
+
 c) Only users with the administrator role will be able to view the full list of active waiters. Waiters will not have access to information about other users.
+
 d) Entities involved: Waiter, Order, Product.
 Relationships: A Waiter can place multiple Orders (one-to-many relationship), and each Order can contain multiple Products (many-to-many relationship).
+
 e) The system must enforcey email uniqueness. It will not be allowed to register more than one waiter with the same email address, to prevent duplicates.
+
 f) Information of waiters who are no longer affiliated with the coffee shop will be retained for 3 months from their last activity, in order to maintain reports and history. After this period, the information may be permanently deleted. If the waiter returns, they must be registered again as a new user.
 
 ### Requirement 3: Menu Product Information
 
 a) The database must store information for each menu item, including: product name, price, associated image, and category (e.g., hot drinks, breakfast, snacks, desserts, etc.). This information is essential for waiters to visually select products when creating an order.
+
 b) This information will be accessed very frequently, as waiters interact with the menu every time a new order is created.
+
 c) All users (administrators and waiters) can view the menu. However, only administrators will have permission to add, edit, or remove products from it.
+
 d) Entities involved: Product, Order, Waiter.
 Relationships: A Product can be associated with many Orders (many-to-many relationship).
+
 e) A product that has been used in previous orders cannot be deleted. Instead, it can be marked as inactive so that it no longer appears in the menu, while preserving order history.
+
 f) Information about active products will be retained indefinitely. Inactive products must be retained in the database for at least 3 months to preserve historical data integrity.
 
 ### Requirement 4: User Session Logging
 
 a) The database must store a record of each session initiated by users (waiters and administrators). Stored data must include: user ID, login date and time, and logout date and time (whether manually or due to browser closure).
+
 b) This information will be used occasionally, mainly by administrators who need to verify usage patterns, monitor attendance, or conduct internal audits.
+
 c) Only administrators will have access to this information. Waiters will not be able to view session logs, whether their own or those of others.
+
 d) Entities involved: Waiter, Session.
 Relationship: A Waiter can have multiple Sessionsy (one-to-many relationship). The Session entity must include fields for login and logout timestamps.
+
 e) Each session must be strictly associated with a valid user. It will not be possible to store session records without linking them to an existing user.
+
 f) Session data must be retained for at least 3 months, which is sufficient time for any internal analysis needed by the administration.
 
 
@@ -431,7 +451,9 @@ The development and operation of the *Coffee Control* system are subject to the 
 
 # 4. Video
 
-# Project management
+# 5. Project management
+
+# Pitch
 
 
 
