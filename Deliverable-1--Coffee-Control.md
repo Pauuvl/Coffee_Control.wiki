@@ -495,9 +495,12 @@ Although we wanted to define the initial coding tasks, we decided to postpone th
 
 The class assignments have been developed collaboratively and are being progressively integrated into the **Coffee\_Control** repository wiki, as we receive the professor's instructions. Among the elements we are currently including are:
 
-• The project's *vision board*.
+• The project's vision board.
+
 •  The user stories prior to the formulation of the main requirements or functions.
+
 •  The system architecture, which is based on a layered structure to facilitate maintainability and scalability.
+
 • The script for the *pitch*, which will serve as a review for Delivery #1.
 
 
