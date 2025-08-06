@@ -204,7 +204,8 @@ The database must store a record of each session initiated by users (waiters and
 
 b) This information will be used occasionally, mainly by administrators who need to verify usage patterns, monitor attendance, or conduct internal audits.
 
- c) Only administrators will have access to this information. Waiters will not be able to view session logs, whether their own or those of others.
+c) Only administrators will have access to this information. Waiters will not be able to view session logs, whether their own or those of others.
+
 d) Entities involved: Waiter, Session.
 Relationship: A Waiter can have multiple Sessions (one-to-many relationship). The Session entity must include fields for login and logout timestamps.
 
