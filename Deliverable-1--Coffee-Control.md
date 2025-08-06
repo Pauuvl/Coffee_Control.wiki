@@ -225,8 +225,6 @@ As a waiter, I want to see a summary of my orders at the end of my shift.
 • US-20.
 As a waiter, I want to receive a visual notification when a new order is ready.
 
-• US-21.
-As a waiter, I want to get a short message (popup) when the kitchen updates the status of my orders.
 
 # 3. Specific requirements
 
@@ -328,19 +326,19 @@ Order data must be isolated per user session so that only the assigned waiter ca
 
 ## 3.2 Usability requirements
 
-1. WHILE the user navigates through the platform, THEN THE Coffee Control system SHALL PROVIDE a simple and consistent interface structure, maintaining the same layout and visual logic across all views, to ensure intuitive use for non-technical users.
+• WHILE the user navigates through the platform, THEN THE Coffee Control system SHALL PROVIDE a simple and consistent interface structure, maintaining the same layout and visual logic across all views, to ensure intuitive use for non-technical users.
 
 
-2. AS SOON AS a new order is submitted, THEN THE Coffee Control system SHALL DISPLAY a confirmation message and SHALL LOAD the updated invoice in less than 3 seconds, allowing the waiter to verify that the process was completed successfully.
+• AS SOON AS a new order is submitted, THEN THE Coffee Control system SHALL DISPLAY a confirmation message and SHALL LOAD the updated invoice in less than 3 seconds, allowing the waiter to verify that the process was completed successfully.
 
 
-3. DURING the use of the application, interface elements such as buttons, menus, and pop-up messages SHOULD BE visually consistent, USING the same style, color palette and typography to enhance recognition and reduce user confusion.
+• DURING the use of the application, interface elements such as buttons, menus, and pop-up messages SHOULD BE visually consistent, USING the same style, color palette and typography to enhance recognition and reduce user confusion.
 
 
-4. IF the system is accessed from a device other than a desktop computer (e.g., tablet or smartphone), THEN THE Coffee Control system SHOULD ADAPT all content responsively to ensure optimal readability and usability, assuming a stable internet connection.
+• IF the system is accessed from a device other than a desktop computer (e.g., tablet or smartphone), THEN THE Coffee Control system SHOULD ADAPT all content responsively to ensure optimal readability and usability, assuming a stable internet connection.
 
 
-5. AFTER the creation or deletion of an order, THEN THE Coffee Control system SHOULD DISPLAY a two-step message: one to confirm the action before execution, and another to notify the user that it was successfully completed.
+• AFTER the creation or deletion of an order, THEN THE Coffee Control system SHOULD DISPLAY a two-step message: one to confirm the action before execution, and another to notify the user that it was successfully completed.
 
 ## 3.3 Logical database requirements
 
@@ -353,6 +351,7 @@ b) This information will be queried frequently, for example, when reviewing the 
 c) Waiters will only be able to access the orders they have placed. Administrators, on the other hand, will have full access to all system orders to monitor the individual performance of each waiter.
 
 d) Entities involved: Order, Waiter, and Product.
+
 Relationships: An Order is placed by a single Waiter (one-to-many relationship), and an Order can contain one or more Products (many-to-many relationship).
 
 e) It will not be possible to register an order without associated products, and each product must have a valid quantity (greater than zero).
@@ -368,6 +367,7 @@ b) This information will be used constantly, as it is required for the login and
 c) Only users with the administrator role will be able to view the full list of active waiters. Waiters will not have access to information about other users.
 
 d) Entities involved: Waiter, Order, Product.
+
 Relationships: A Waiter can place multiple Orders (one-to-many relationship), and each Order can contain multiple Products (many-to-many relationship).
 
 e) The system must enforcey email uniqueness. It will not be allowed to register more than one waiter with the same email address, to prevent duplicates.
@@ -383,6 +383,7 @@ b) This information will be accessed very frequently, as waiters interact with t
 c) All users (administrators and waiters) can view the menu. However, only administrators will have permission to add, edit, or remove products from it.
 
 d) Entities involved: Product, Order, Waiter.
+
 Relationships: A Product can be associated with many Orders (many-to-many relationship).
 
 e) A product that has been used in previous orders cannot be deleted. Instead, it can be marked as inactive so that it no longer appears in the menu, while preserving order history.
@@ -398,6 +399,7 @@ b) This information will be used occasionally, mainly by administrators who need
 c) Only administrators will have access to this information. Waiters will not be able to view session logs, whether their own or those of others.
 
 d) Entities involved: Waiter, Session.
+
 Relationship: A Waiter can have multiple Sessionsy (one-to-many relationship). The Session entity must include fields for login and logout timestamps.
 
 e) Each session must be strictly associated with a valid user. It will not be possible to store session records without linking them to an existing user.
