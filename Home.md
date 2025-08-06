@@ -1,5 +1,31 @@
 # **Coffee Control**
 ![Imagen de WhatsApp 2025-07-26 a las 14 27 50_912e122d](https://github.com/user-attachments/assets/a51ddaf8-cabe-4ec6-a7a6-95a76057f866)
+## 2. References
+### a) Input format:
+The waiter can log into the system using their employee account, which was previously created by the administrator. Then, the waiter selects the products that the customer wants, interacting with the menu more easily since they only need to click on the image of the product they wish to add.
+Output format:
+Once the order is confirmed, the system automatically saves all the order details. Moreover, not only is the order stored, but the system also calculates the total price, so the waiter doesn’t have to do the math manually.
+
+### b) Supporting or background information:
+Currently, many waiters still take customer orders manually or use some existing applications that complicate the process. While these systems may allow product selection digitally, they often lack proper order history storage and, most importantly, require the waiter to manually calculate the total cost of the order.
+“Coffee Control” offers a visual, fast, and simple solution, where waiters only need to click on product images to build the order, while the system automatically calculates the total and stores all the relevant information.
+### c) Problems the software aims to solve:
+•	The disorganization that some coffee shops experience when taking orders, especially on days with a high number of customers, making it difficult for waiters to manage handwritten orders and pass them to the kitchen.
+•	The difficulty of calculating large orders, which, while solvable with a calculator, can slow down the process. The software eliminates the need for any manual calculations.
+•	The complexity of other existing applications, which often present a lifeless and hard-to-understand interface.
+“Coffee Control” solves these problems by offering a clean, visual interface, an individual login system for each waiter, and automatic order history tracking.
+
+
+### The technologies that we will use in our project are:
+•	Django
+•	React
+•	Boostrap
+•	HTML
+•	CSS
+
+### d) Special packaging instructions:
+No special packaging is required to use Coffee Control. The application is web-based and accessible directly from a browser. No local installation or export process is needed.
+
 # US
 ### US-01.
 As a waiter, I want to register orders digitally (for take-out or dine-in), so the kitchen receives the information clearly and quickly.
