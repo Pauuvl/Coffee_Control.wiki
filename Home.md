@@ -182,6 +182,22 @@ The system must support concurrent access by multiple waiters without performanc
 ### NFR-10
 Order data must be isolated per user session so that only the assigned waiter can access, edit, or cancel their own orders, following role-based access control (RBAC) policies.
 
+# 3.2 Usability requirements
+
+1. WHILE the user navigates through the platform, THEN THE Coffee Control system SHALL PROVIDE a simple and consistent interface structure, maintaining the same layout and visual logic across all views, to ensure intuitive use for non-technical users.
+
+
+2. AS SOON AS a new order is submitted, THEN THE Coffee Control system SHALL DISPLAY a confirmation message and SHALL LOAD the updated invoice in less than 3 seconds, allowing the waiter to verify that the process was completed successfully.
+
+
+3. DURING the use of the application, interface elements such as buttons, menus, and pop-up messages SHOULD BE visually consistent, USING the same style, color palette and typography to enhance recognition and reduce user confusion.
+
+
+4. IF the system is accessed from a device other than a desktop computer (e.g., tablet or smartphone), THEN THE Coffee Control system SHOULD ADAPT all content responsively to ensure optimal readability and usability, assuming a stable internet connection.
+
+
+5. AFTER the creation or deletion of an order, THEN THE Coffee Control system SHOULD DISPLAY a two-step message: one to confirm the action before execution, and another to notify the user that it was successfully completed.
+
 ## 3.3 Requirement 4: User Session Logging
 
 The database must store a record of each session initiated by users (waiters and administrators). Stored data must include: user ID, login date and time, and logout date and time (whether manually or due to browser closure).
