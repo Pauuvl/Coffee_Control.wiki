@@ -408,6 +408,20 @@ e) Each session must be strictly associated with a valid user. It will not be po
 
 f) Session data must be retained for at least 3 months, which is sufficient time for any internal analysis needed by the administration.
 
+### Requirement 5: User Authentication
+
+a) The database must store the necessary information to authenticate system users (waiters and administrators). This includes email address, encrypted password, and user role.
+
+b) This information will be used every time a user attempts to log in to the application, which implies constant and critical system usage.
+
+c) The system must validate authentication data at the start of each session. Access will be granted only if the email and password match the records in the database. The authentication process must distinguish between roles (waiter or administrator) to redirect the user to the correct interface.
+
+d) Entities involved: User, Role.
+Relationships: Each User is assigned a Role (one-to-one relationship). The role defines the user's permissions within the system.
+
+e) Passwords must be securely stored using appropriate encryption algorithms (e.g., hashing with salt). Plain-text password storage is strictly prohibited.
+
+f) Failed login attempts must be logged for at least 3 months for potential security audits. Additionally, a password recovery mechanism via email must be implemented.
 
  ## 3.4 Constraints
 
