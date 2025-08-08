@@ -1,5 +1,5 @@
 # **Coffee Control**
-[text](https://youtu.be/nS49NaX9yJo)
+
 <img width="1024" height="1024" alt="imagen_2025-08-06_102340977" src="https://github.com/user-attachments/assets/08bf6db8-5d2c-470e-8362-9205cfb80cef" />
 
 # Vision Board
@@ -468,6 +468,7 @@ The development and operation of the *Coffee Control* system are subject to the 
 • Advanced features like order prediction or customer-facing modules are out of scope for the current phase.
 
 # 4. Video
+[Youtube video](https://youtu.be/nS49NaX9yJo)
 
 # 5. Project management
 
