@@ -1,5 +1,6 @@
 # Logo
-<img width="1024" height="1024" alt="imagen_2025-08-06_102340977" src="https://github.com/user-attachments/assets/08bf6db8-5d2c-470e-8362-9205cfb80cef" />
+![coffeecontrol](https://github.com/user-attachments/assets/7d0e5c9d-d775-49fd-9e32-54be65cdb276)
+
 
 # Vision Board
 
