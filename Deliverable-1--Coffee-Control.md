@@ -544,7 +544,7 @@ Why invest in Coffee Control?
 Because it transforms chaos into organization, disorder into efficiency, and frustration into satisfaction.
 It boosts staff productivity, reduces human error, and improves the experience for the end customer.
 
-# 7.High-level design
+# 7. High-level design
 
 <img width="788" height="452" alt="image" src="https://github.com/user-attachments/assets/664e7763-2a8d-4ef5-890b-6200261505a2" />
 
