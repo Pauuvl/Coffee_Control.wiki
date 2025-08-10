@@ -1,5 +1,6 @@
 # **Coffee Control**
 
+# Logo
 <img width="1024" height="1024" alt="imagen_2025-08-06_102340977" src="https://github.com/user-attachments/assets/08bf6db8-5d2c-470e-8362-9205cfb80cef" />
 
 # Vision Board
@@ -489,6 +490,9 @@ We met again on Saturday, as in previous weeks. The discussion focused on the pr
 
 Although we wanted to define the initial coding tasks, we decided to postpone that decision until we received the professor's approval. Therefore, the distribution of development tasks was scheduled for Week 4.
 
+### Week 4:
+In the meeting we held on Thursday, we recorded the video for the delivery; we divided the tasks that must be ready for the presentation, and finally, we took care of verifying minor details such as ensuring that the wiki included the pitch, the high-level model table, a missing requirement and its description, as well as this weekly’s description, which we planned to finalize on the holiday to wrap things up.
+
 ## Report Retrospective
 
 ### Continue doing (good practices we will keep):
@@ -542,7 +546,7 @@ Why invest in Coffee Control?
 Because it transforms chaos into organization, disorder into efficiency, and frustration into satisfaction.
 It boosts staff productivity, reduces human error, and improves the experience for the end customer.
 
-# High-level design
+# 7.High-level design
 
 <img width="788" height="452" alt="image" src="https://github.com/user-attachments/assets/664e7763-2a8d-4ef5-890b-6200261505a2" />
 
