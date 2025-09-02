@@ -1,0 +1,70 @@
+## 1. Architecture & Data 
+### 1.1. Deployment Diagram
+### 1.2. Component Diagram 
+<img width="975" height="270" alt="image" src="https://github.com/user-attachments/assets/76a8621a-d4c6-49b8-bb2b-3782acbe4918" />
+### 1.3. Data Model
+## 2. Mockups
+![Untitled (1)](https://github.com/user-attachments/assets/fdf1f716-269a-4d9b-b3f3-e96a2afb44a3)
+### 1. ¿Qué? – Principales grupos de contenido
+
+•Homepage: acceso al sistema con inicio de sesión.
+
+•Menú (Landing): listado de productos con descripción, precio y opción de agregar al carrito.
+
+•Carrito: resumen de productos seleccionados, subtotal, impuestos y total.
+
+•Confirmar pedido: formulario con datos adicionales (nombre cliente, mesa/para llevar, observaciones).
+
+•Vista Admin: menú de gestión (activar/desactivar productos, eliminar productos, administrar usuarios, consultar historial).
+
+### 2. ¿Dónde? – Estructura de la información
+
+•Mesero:
+
+Menú → Carrito → Confirmar pedido.
+
+Flujo lineal y sencillo orientado al registro de órdenes.
+
+•Administrador:
+
+Menú Admin: activar/desactivar productos visibles al mesero.
+
+Gestión backend: usuarios, historial, productos.
+
+## Estructura jerárquica:
+
+• Homepage (acceso)
+
+   Vista Mesero
+
+   Menú
+
+   Carrito
+
+   Confirmar pedido
+
+•Vista Administrador
+
+   Menú con opciones de control de productos
+
+   Backend con gestión de usuarios e historial
+### 3. ¿Cómo? – Interacción y visualización de la interfaz de usuario
+
+•Flujo Mesero:
+
+Ingresa → Menú (elige productos).
+
+Carrito (ve el total y detalles).
+
+Confirmar pedido (añade nombre del cliente, mesa/para llevar, observaciones).
+
+Confirmar orden (pedido queda registrado en el sistema).
+
+•Flujo Administrador:
+
+Ingresa → Menú Admin.
+
+Gestiona productos (activar/desactivar, eliminar).
+
+Desde el backend: agrega usuarios, productos o consulta historial de pedidos.
+
