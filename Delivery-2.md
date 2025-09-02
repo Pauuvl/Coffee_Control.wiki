@@ -71,3 +71,7 @@ Gestiona productos (activar/desactivar, eliminar).
 
 Desde el backend: agrega usuarios, productos o consulta historial de pedidos.
 
+### 3. Repository 
+<img width="1448" height="606" alt="image" src="https://github.com/user-attachments/assets/e95f520c-bf09-4194-8d38-ac75a0ff6f21" />
+
+
