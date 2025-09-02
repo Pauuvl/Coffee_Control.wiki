@@ -59,7 +59,7 @@ Ingresa → Menú (elige productos).
 
 Carrito (ve el total y detalles).
 
-Confirmar pedido (añade nombre del cliente, mesa/para llevar, observaciones).
+Confirmar pedido (añade nombre del cliente/ mesa, consumir en el local/para llevar, observaciones).
 
 Confirmar orden (pedido queda registrado en el sistema).
 
