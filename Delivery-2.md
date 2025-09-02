@@ -4,7 +4,7 @@
 <img width="975" height="270" alt="image" src="https://github.com/user-attachments/assets/76a8621a-d4c6-49b8-bb2b-3782acbe4918" />
 ### 1.3. Data Model
 ## 2. Mockups
-![Untitled (1)](https://github.com/user-attachments/assets/fdf1f716-269a-4d9b-b3f3-e96a2afb44a3)
+![Untitled (1)](https://github.com/user-attachments/assets/73e69fb6-d3ad-41f0-ad13-54ed3dfcebd5)
 ### 1. ¿Qué? – Principales grupos de contenido
 
 •Homepage: acceso al sistema con inicio de sesión.
