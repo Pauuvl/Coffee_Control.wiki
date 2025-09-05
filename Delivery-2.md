@@ -1,5 +1,6 @@
 ## 1. Architecture & Data 
 ### 1.1. Deployment Diagram
+[[Diagrama_despliegue.drawio.png]]
 ### 1.2. Component Diagram 
 <img width="975" height="270" alt="image" src="https://github.com/user-attachments/assets/76a8621a-d4c6-49b8-bb2b-3782acbe4918" />
 ### 1.3. Data Model
