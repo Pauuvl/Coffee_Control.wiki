@@ -1,16 +1,15 @@
 ## 1. Architecture & Data 
-### 1.1. Deployment Diagram
+##  1.1. Deployment Diagram
 <img width="950" height="370" alt="Diagrama_despliegue drawio" src="https://github.com/user-attachments/assets/b5f504f6-f77e-4440-a613-cb7b07332ea3" />
 
-### 1.2. Component Diagram 
+##  1.2. Component Diagram 
 <img width="950" height="270" alt="image" src="https://github.com/user-attachments/assets/76a8621a-d4c6-49b8-bb2b-3782acbe4918" />
 
 ### 1.3. Data Model
 
 <img width="1052" height="607" alt="Modelo de datos" src="https://github.com/user-attachments/assets/2f33d2b6-935d-4612-b750-cb08bb9b07e0" />
 
-
-## 2. Mockups
+#2. Mockups
 
 ![Untitled (1)](https://github.com/user-attachments/assets/73e69fb6-d3ad-41f0-ad13-54ed3dfcebd5)
 
@@ -77,7 +76,7 @@ Gestiona productos (activar/desactivar, eliminar).
 
 Desde el backend: agrega usuarios, productos o consulta historial de pedidos.
 
-### 3. Repository 
+# 3. Repository 
 <img width="1448" height="606" alt="image" src="https://github.com/user-attachments/assets/e95f520c-bf09-4194-8d38-ac75a0ff6f21" />
 
 # 5. Project Management
@@ -115,5 +114,3 @@ Working with insufficient documentation in the code. This sometimes makes it dif
 * Documenting tasks more thoroughly in GitHub, including evidence of completed work, to clearly verify progress.
 
 * Creating and updating new tasks in the repository for the details that still need to be finalized or improved.
-
-+
