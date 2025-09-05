@@ -7,6 +7,9 @@
 
 ### 1.3. Data Model
 
+<img width="1052" height="607" alt="Modelo de datos" src="https://github.com/user-attachments/assets/2f33d2b6-935d-4612-b750-cb08bb9b07e0" />
+
+
 ## 2. Mockups
 
 ![Untitled (1)](https://github.com/user-attachments/assets/73e69fb6-d3ad-41f0-ad13-54ed3dfcebd5)
