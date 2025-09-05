@@ -80,4 +80,40 @@ Desde el backend: agrega usuarios, productos o consulta historial de pedidos.
 ### 3. Repository 
 <img width="1448" height="606" alt="image" src="https://github.com/user-attachments/assets/e95f520c-bf09-4194-8d38-ac75a0ff6f21" />
 
+# 5. Project Management
 
+## Weekly Meetings
+
+### Week 5:
+After completing the presentation of the first deliverable, we met on Saturday to assign the coding tasks for the next sprint. The goal was to ensure that these tasks were related to one another, allowing each member to make progress independently while building on what had already been developed in Sprint 1. From the beginning, we prioritized the creation of the administrative profile so that it would not become a problem later, since delaying it could imply restructuring the entire system.
+
+### Week 6:
+This week, the team member responsible for the database began building the login module to capture the required user information. Meanwhile, the design team worked on improving the initial forms, which had been created in a very basic but functional way during Sprint 1. The improvements sought to preserve the original style while making the forms more user-friendly.
+
+### Week 7:
+The tasks for Deliverable #2 were divided among team members, and a meeting was held where the database lead explained the changes made after receiving the professor’s feedback. The adjustments included simplifying the system by distributing certain functionalities into separate apps in Django. Additionally, we verified that for the platform to work across multiple devices simultaneously, deployment would be necessary. However, we acknowledged that the current deployment method would be inefficient if the number of users increased significantly.
+
+### Week 8:
+The team carried out an internal feedback session focused on the design of the diagrams. We also divided the speaking parts for the video recording and agreed on the details that each member needed to improve in their assigned tasks. Finally, we discussed whether the use of React would be necessary, and we updated the GitHub repository with the items completed up to that point.
+
+## Sprint Retrospective
+
+### Continue doing (best practices):
+
+* Assigning tasks equitably, which has allowed each member to stay focused on their responsibilities.
+
+* Maintaining constant communication and providing feedback among team members, especially regarding deliverables.
+
+* Preserving the collaborative spirit, which has been our main strength so far.
+
+### Stop doing (process problems):
+
+Working with insufficient documentation in the code. This sometimes makes it difficult to identify dependencies between components, and delays occur when one member cannot proceed without another’s progress.
+
+### Start doing (process improvements):
+
+* Documenting tasks more thoroughly in GitHub, including evidence of completed work, to clearly verify progress.
+
+* Creating and updating new tasks in the repository for the details that still need to be finalized or improved.
+
++
