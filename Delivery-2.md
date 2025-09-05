@@ -3,7 +3,7 @@
 <img width="950" height="270" alt="Diagrama_despliegue drawio" src="https://github.com/user-attachments/assets/b5f504f6-f77e-4440-a613-cb7b07332ea3" />
 
 ### 1.2. Component Diagram 
-<img width="975" height="370" alt="image" src="https://github.com/user-attachments/assets/76a8621a-d4c6-49b8-bb2b-3782acbe4918" />
+<img width="975" height="570" alt="image" src="https://github.com/user-attachments/assets/76a8621a-d4c6-49b8-bb2b-3782acbe4918" />
 
 ### 1.3. Data Model
 
