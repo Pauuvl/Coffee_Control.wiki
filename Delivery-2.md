@@ -11,7 +11,14 @@
 
 # 2. Mockups
 
-![Untitled (1)](https://github.com/user-attachments/assets/73e69fb6-d3ad-41f0-ad13-54ed3dfcebd5)
+<img width="872" height="591" alt="image" src="https://github.com/user-attachments/assets/4c28a466-c043-49af-9e1f-16771265573b" />
+<img width="751" height="795" alt="image" src="https://github.com/user-attachments/assets/a119432c-46bb-4aad-90ad-bae421d8e069" />
+<img width="940" height="723" alt="image" src="https://github.com/user-attachments/assets/d0e0a983-c79a-4d08-96ab-c44f5155e625" />
+<img width="961" height="646" alt="image" src="https://github.com/user-attachments/assets/0367503a-e357-41e8-a58c-f020c7ecafe1" />
+
+<img width="727" height="818" alt="image" src="https://github.com/user-attachments/assets/7575d181-58c5-415a-afdb-99a3752f5d80" />
+
+
 
 ### 1. ¿Qué? – Principales grupos de contenido
 
@@ -78,9 +85,9 @@ Desde el backend: agrega usuarios, productos o consulta historial de pedidos.
 
 # 3. Repository 
 <img width="1448" height="606" alt="image" src="https://github.com/user-attachments/assets/e95f520c-bf09-4194-8d38-ac75a0ff6f21" />
-
+##  4. Video
+[video](https://youtu.be/Gw6Nx5mgFkQ?si=wnNC34rlWjB3TOtK)
 # 5. Project Management
-
 ## Weekly Meetings
 
 ### Week 5:
