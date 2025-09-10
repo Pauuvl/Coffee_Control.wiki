@@ -19,69 +19,71 @@
 <img width="727" height="818" alt="image" src="https://github.com/user-attachments/assets/7575d181-58c5-415a-afdb-99a3752f5d80" />
 
 
+### 1. What? – Main content groups
 
-### 1. ¿Qué? – Principales grupos de contenido
+•Homepage: access to the system with login.
 
-•Homepage: acceso al sistema con inicio de sesión.
+•Menu (Landing): list of products with description, price and option to add to cart.
 
-•Menú (Landing): listado de productos con descripción, precio y opción de agregar al carrito.
+•Cart: summary of selected products, subtotal, taxes and total.
 
-•Carrito: resumen de productos seleccionados, subtotal, impuestos y total.
+•Confirm order: form with additional information (customer name, table/takeaway, comments).
 
-•Confirmar pedido: formulario con datos adicionales (nombre cliente, mesa/para llevar, observaciones).
+•Admin view: management menu (activate/deactivate products, delete products, manage users, view history).
 
-•Vista Admin: menú de gestión (activar/desactivar productos, eliminar productos, administrar usuarios, consultar historial).
+### 2. Where? – Information structure
 
-### 2. ¿Dónde? – Estructura de la información
+•Waiter:
 
-•Mesero:
+Menu → Cart → Confirm order.
 
-Menú → Carrito → Confirmar pedido.
+Simple, linear flow focused on order entry.
 
-Flujo lineal y sencillo orientado al registro de órdenes.
+•Administrator:
 
-•Administrador:
+Admin menu: activate/deactivate products visible to the waiter.
 
-Menú Admin: activar/desactivar productos visibles al mesero.
+Backend management: users, history, products.
 
-Gestión backend: usuarios, historial, productos.
+## Hierarchical structure:
 
-## Estructura jerárquica:
+• Homepage (access)
 
-• Homepage (acceso)
+   Waiter view
 
-   Vista Mesero
+   Menu
 
-   Menú
+   Cart
 
-   Carrito
+   Confirm order
 
-   Confirmar pedido
+•Administrator View
 
-•Vista Administrador
+   Menu with product control options
 
-   Menú con opciones de control de productos
+   Backend with user and history management
+### 3. How? – Interaction and visualisation of the user interface
 
-   Backend con gestión de usuarios e historial
-### 3. ¿Cómo? – Interacción y visualización de la interfaz de usuario
+•Waiter Flow:
 
-•Flujo Mesero:
+Log in → Menu (select products).
 
-Ingresa → Menú (elige productos).
+Cart (view total and details).
 
-Carrito (ve el total y detalles).
+Confirm order (add customer/table name, eat in/takeaway, comments).
 
-Confirmar pedido (añade nombre del cliente/ mesa, consumir en el local/para llevar, observaciones).
+Confirm order (order is recorded in the system).
 
-Confirmar orden (pedido queda registrado en el sistema).
+•Administrator Flow:
 
-•Flujo Administrador:
+Log in → Admin Menu.
 
-Ingresa → Menú Admin.
+Manage products (activate/deactivate, delete).
 
-Gestiona productos (activar/desactivar, eliminar).
+From the backend: add users, products or view order history.
 
-Desde el backend: agrega usuarios, productos o consulta historial de pedidos.
+Traducido con DeepL (https://dee.pl/apps)
+
 
 # 3. Repository 
 <img width="1448" height="606" alt="image" src="https://github.com/user-attachments/assets/e95f520c-bf09-4194-8d38-ac75a0ff6f21" />
