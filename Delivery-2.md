@@ -89,8 +89,11 @@ From the backend: add users, products or view order history.
 
 # 3. Repository 
 <img width="1448" height="606" alt="image" src="https://github.com/user-attachments/assets/e95f520c-bf09-4194-8d38-ac75a0ff6f21" />
-##  4. Video
+
+# 4. Video
+
 [video](https://youtu.be/Gw6Nx5mgFkQ?si=wnNC34rlWjB3TOtK)
+
 # 5. Project Management
 ## Weekly Meetings
 
