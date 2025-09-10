@@ -1,4 +1,4 @@
-## 1. Architecture & Data 
+# 1. Architecture & Data 
 ##  1.1. Deployment Diagram
 <img width="950" height="370" alt="Diagrama_despliegue drawio" src="https://github.com/user-attachments/assets/b5f504f6-f77e-4440-a613-cb7b07332ea3" />
 
