@@ -4,6 +4,7 @@
 
 <img width="1222" height="858" alt="Diagrama modelo de datos Proyecto integrador" src="https://github.com/user-attachments/assets/1366b23b-514b-4d1a-8b14-d2c0b98b74bd" />
 
+
 Changes made: the only modification was in the Orders model, where the fields payment method, subtotal, and taxes were added to expand the form and integrate it with the shopping cart. This adjustment allows the application to better simulate a real-world environment, including the VAT calculation.
 
 # 5. Project Management
