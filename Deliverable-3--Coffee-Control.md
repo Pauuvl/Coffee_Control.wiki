@@ -1,12 +1,17 @@
 # 1. Architecture & Data
 
+## 1.2. Component Diagram
+<img width="1332" height="488" alt="image" src="https://github.com/user-attachments/assets/e757ecf4-d220-4d3a-8750-267ab72d5eb3" />
+
+
 ## 1.3. Data Model
 
 <img width="1222" height="858" alt="Diagrama modelo de datos Proyecto integrador" src="https://github.com/user-attachments/assets/1366b23b-514b-4d1a-8b14-d2c0b98b74bd" />
 
 
+
 Changes made: the only modification was in the Orders model, where the fields payment method, subtotal, and taxes were added to expand the form and integrate it with the shopping cart. This adjustment allows the application to better simulate a real-world environment, including the VAT calculation.
-# 3. Corporate image
+# 2. Corporate image
 ## Logo
 <img width="1057" height="831" alt="image" src="https://github.com/user-attachments/assets/dfc41523-643f-4525-8c85-43683d78b609" />
 
