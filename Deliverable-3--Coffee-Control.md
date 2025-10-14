@@ -9,8 +9,10 @@ Changes made: the only modification was in the Orders model, where the fields pa
 # 3. Corporate image
 ## Logo
 <img width="1057" height="831" alt="image" src="https://github.com/user-attachments/assets/dfc41523-643f-4525-8c85-43683d78b609" />
+
 ## Slogan
 <img width="1024" height="796" alt="image" src="https://github.com/user-attachments/assets/aa7056f4-defb-41df-937b-3c0c37dba3a1" />
+
 ## Paleta de colores 
 <img width="1024" height="796" alt="image" src="https://github.com/user-attachments/assets/5e4ef37d-d854-4df4-8c22-9f5cf10b9cb6" />
 
