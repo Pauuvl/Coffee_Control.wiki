@@ -6,7 +6,8 @@
 
 
 Changes made: the only modification was in the Orders model, where the fields payment method, subtotal, and taxes were added to expand the form and integrate it with the shopping cart. This adjustment allows the application to better simulate a real-world environment, including the VAT calculation.
-
+# 4. Video 
+https://youtu.be/WCFq_ijmxnw?si=CynSmObQW4aENkV4
 # 5. Project Management
 ## 5.2 Weekly Meetings
 
