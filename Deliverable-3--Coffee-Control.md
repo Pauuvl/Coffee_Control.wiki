@@ -2,6 +2,9 @@
 ##  1.1. Deployment Diagram
 <img width="950" height="370" alt="Diagrama_despliegue drawio" src="https://github.com/user-attachments/assets/b5f504f6-f77e-4440-a613-cb7b07332ea3" />
 
+
+Changes made: No changes are observed in the deployment diagram because the changes made to the application were more dedicated to the frontend.
+
 ## 1.2. Component Diagram
 <img width="1332" height="488" alt="image" src="https://github.com/user-attachments/assets/e757ecf4-d220-4d3a-8750-267ab72d5eb3" />
 
@@ -10,7 +13,6 @@
 
 <img width="1222" height="858" alt="Diagrama modelo de datos Proyecto integrador" src="https://github.com/user-attachments/assets/1366b23b-514b-4d1a-8b14-d2c0b98b74bd" />
 
-Changes made: No changes are observed in the deployment diagram because the changes made to the application were more dedicated to the frontend.
 
 Changes made: the only modification was in the Orders model, where the fields payment method, subtotal, and taxes were added to expand the form and integrate it with the shopping cart. This adjustment allows the application to better simulate a real-world environment, including the VAT calculation.
 # 2. Corporate image
