@@ -28,6 +28,9 @@ Changes made: the only modification was in the Orders model, where the fields pa
 # 4. Video 
 https://youtu.be/WCFq_ijmxnw?si=CynSmObQW4aENkV4
 # 5. Project Management
+## 5.1 Backlog
+<img width="1115" height="443" alt="Captura de pantalla 2025-10-15 102538" src="https://github.com/user-attachments/assets/f61f67ea-7577-4603-90e5-7c3a8cee243c" />
+
 ## 5.2 Weekly Meetings
 
 ### Week 9:
