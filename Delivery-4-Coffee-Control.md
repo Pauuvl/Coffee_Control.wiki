@@ -1,6 +1,11 @@
 #  1. Project requirements
+<img width="804" height="783" alt="image" src="https://github.com/user-attachments/assets/828748b3-dea2-43bb-a9d8-93e4a52aed7b" />
+
 
 #  2. System design
+## 2.2. Implementation View 
+<img width="1332" height="488" alt="image" src="https://github.com/user-attachments/assets/e757ecf4-d220-4d3a-8750-267ab72d5eb3" />
+
 ## 2.3. Data Model
 
 <img width="1222" height="858" alt="image" src="https://github.com/user-attachments/assets/fe8baf10-b8ea-4a1c-afe2-7c9afe8016de" />
