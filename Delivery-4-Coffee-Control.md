@@ -16,8 +16,7 @@ There were no changes in the data model since the stories developed during this 
 #  3. Usability analysis
 <img width="1185" height="385" alt="image" src="https://github.com/user-attachments/assets/1d22171b-5961-4cf9-86cb-1891b423e8a0" />
 #  5. Video
-
-[[text](url)](https://youtu.be/lgp5qiutTfc?si=n7w-8U0LMNceQo1B)
+[[Video](https://youtu.be/lgp5qiutTfc?si=n7w-8U0LMNceQo1B)]
 # 6. Project Management
 
 ## 6.2. Weekly Meetings
