@@ -3,6 +3,9 @@
 
 
 #  2. System design
+##  2.1. Deployment Diagram
+<img width="1741" height="741" alt="Diagrama_despliegue drawio (1)" src="https://github.com/user-attachments/assets/b219d09c-979b-4399-90d0-d5d70249c094" />
+
 ## 2.2. Implementation View 
 <img width="1332" height="488" alt="image" src="https://github.com/user-attachments/assets/e757ecf4-d220-4d3a-8750-267ab72d5eb3" />
 
