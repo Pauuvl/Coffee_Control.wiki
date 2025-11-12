@@ -25,6 +25,9 @@ https://youtu.be/lgp5qiutTfc?si=n7w-8U0LMNceQo1B
 
 # 6. Project Management
 
+## 6.1. Backlog
+<img width="1302" height="501" alt="Captura de pantalla 2025-11-11 225437" src="https://github.com/user-attachments/assets/5ae28b00-10ff-4904-855f-7ea53397186f" />
+
 ## 6.2. Weekly Meetings
 
 ### Week 14:
